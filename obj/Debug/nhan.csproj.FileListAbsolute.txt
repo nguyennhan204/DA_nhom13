@@ -1,0 +1,11 @@
+D:\đồ án\nhan\bin\Debug\nhan.exe.config
+D:\đồ án\nhan\bin\Debug\nhan.exe
+D:\đồ án\nhan\bin\Debug\nhan.pdb
+D:\đồ án\nhan\obj\Debug\nhan.csproj.AssemblyReference.cache
+D:\đồ án\nhan\obj\Debug\nhan.Form1.resources
+D:\đồ án\nhan\obj\Debug\nhan.Properties.Resources.resources
+D:\đồ án\nhan\obj\Debug\nhan.csproj.GenerateResource.cache
+D:\đồ án\nhan\obj\Debug\nhan.csproj.CoreCompileInputs.cache
+D:\đồ án\nhan\obj\Debug\nhan.exe
+D:\đồ án\nhan\obj\Debug\nhan.pdb
+D:\đồ án\nhan\obj\Debug\nhan.exe.config
